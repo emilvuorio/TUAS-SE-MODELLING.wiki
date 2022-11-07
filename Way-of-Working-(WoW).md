@@ -2,9 +2,8 @@
 
 ![](https://blog.knoldus.com/wp-content/uploads/2020/05/cover-first-steps-git.png)
 
-This Way of working tells our team’s common practices, and how we will use your Github/-lab with Jira integration. It's also known as working agreements, team arrangements, shared expectations, ground rules and group understandings. This WoW contains for example how often commits are made, when we do a pull request, who responds to the pull request and how, the use of branches, what kind of commit messages we’ll write, how to make commits traceable to the Jira issue, etc. 
+This Way of working tells our team’s common practices, and how we will use your Github/-lab with Jira integration. It's also known as working agreements, team arrangements, shared expectations, ground rules and group understandings. This WoW contains for example how often commits are made, when we make a pull request, who responds to the pull request and how, the use of branches, and what kind of commit messages we’ll write. 
 
-// A short set of rules/instructions is enough (e.g. a bullet list)//
 
 ## Common practices
 
